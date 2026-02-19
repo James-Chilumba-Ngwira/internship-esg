@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => ({
   base: process.env.NETLIFY
     ? "/"
     : mode === "production"
-      ? "/KBTU-ESG-Website/"
+      ? "/internship-esg/"
       : "/",
   plugins: [react()],
   resolve: {
